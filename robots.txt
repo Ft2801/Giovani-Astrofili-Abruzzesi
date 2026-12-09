@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ft2801.github.io/Giovani-Astrofili-Abruzzesi/sitemap.xml
