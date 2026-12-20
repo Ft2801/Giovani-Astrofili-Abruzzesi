@@ -15,6 +15,26 @@
 
   var EVENTS = [
     {
+      date: '2026-12-19',
+      label: '19 dicembre 2026',
+      desc: 'Open Night al Liceo Classico D\'Annunzio di Pescara: osservazione ai telescopi con i soci del GASPRA e stand informativo.'
+    },
+    {
+      date: '2026-12-18',
+      label: '18 dicembre 2026',
+      desc: 'Corso di astronomia al Liceo Classico D\'Annunzio di Pescara con osservazione all\'aperto ai telescopi, in collaborazione con il GASPRA.'
+    },
+    {
+      date: '2026-12-12',
+      label: '12 dicembre 2026',
+      desc: 'Open Day al Liceo Scientifico Galilei di Pescara: osservazioni al telescopio di Saturno e di altri oggetti celesti con il GASPRA.'
+    },
+    {
+      date: '2026-12-05',
+      label: '5 dicembre 2026',
+      desc: 'Pescara ad Astra all\'Aurum di Pescara: rassegna astronomica con conferenze, osservazione in terrazza e mostra, promossa da GASPRA e ScienzAperta.'
+    },
+    {
       date: '2026-10-17',
       label: '17 ottobre 2026',
       desc: 'Escursione in montagna in collaborazione con Cieli Limpidi, per una serata di osservazione astronomica sul campo.'
